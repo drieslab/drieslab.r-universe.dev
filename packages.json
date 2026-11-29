@@ -31,5 +31,13 @@
   {
     "package": "spatialHMRF",
     "url": "https://github.com/drieslab/spatialHMRF"
+  },
+  {
+    "package": "lrmaprs",
+    "url": "https://github.com/drieslab/lrmaprs"
+  },
+  {
+    "package": "lrmap",
+    "url": "https://github.com/drieslab/lrmap"
   }
 ]
