@@ -27,5 +27,9 @@
   {
     "package": "edgeicgrs",
     "url": "https://github.com/drieslab/edgeicgrs"
+  },
+  {
+    "package": "spatialHMRF",
+    "url": "https://github.com/drieslab/spatialHMRF"
   }
 ]
